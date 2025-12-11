@@ -1,0 +1,22 @@
+name: challenge_club
+description: Challenge Club - Offline-first MVP scaffold (Windows build ready). Add Firebase later if needed.
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  shared_preferences: ^2.1.1
+  uuid: ^3.0.7
+  image_picker: ^0.8.7+5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
